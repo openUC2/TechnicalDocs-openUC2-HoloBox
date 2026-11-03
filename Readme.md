@@ -86,7 +86,11 @@ This set enables:
 ![](./IMAGES/MachZ.jpg)
 
 
-### **2. Digital Extension – Holography & Computation**
+### **2. Digital Extension – Holography & Computation (deprecated)**
+
+**The new computational part of the HoloBox is now integrated into the ImSwitch system. We decided to integrate a Raspberry Pi 5 overa a Raspberry Pi Nano to have better performance and capabilities.**
+
+*For the legacy part, you can follow the custom Raspberry PI image here:*
 
 Adds the digital and computational layer:
 
@@ -109,7 +113,7 @@ This set enables:
 * Computational imaging
 * Integration into coding classes
 
-![](./IMAGES/Reconstruction.jpg)
+![](./IMAGES/Reconstruction.gif)
 
 
 ## Modularity & Open-Source Philosophy
