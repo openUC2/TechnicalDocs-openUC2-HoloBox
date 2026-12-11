@@ -84,7 +84,7 @@ def main():
     ap.add_argument("--size", type=int, default=128, help="tile size in pixels = resolution of the far field")
     ap.add_argument("--tiles", type=int, default=8, help="tile repeats per side")
     ap.add_argument("--dpi", type=int, default=1200, help="printer resolution")
-    ap.add_argument("--dots", type=int, default=1, help="printer dots per hologram pixel (2-3 if your printer smears)")
+    ap.add_argument("--dots", type=int, default=1, help="printer dots per hologram pixel (most laser printers need 4 at 1200 dpi)")
     ap.add_argument("--beam", type=float, default=2.0, help="laser beam diameter in mm (preview only)")
     ap.add_argument("--iters", type=int, default=100, help="IFTA iterations")
     ap.add_argument("--invert", action="store_true", help="light up the other pixels")
